@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A little something for you, Ireneo!</title>
+    <meta
+      name="description"
+      content="A magical Christmas and New Year 2027 digital keepsake letter dedicated by Emelyn to Ireneo Troyo."
+    />
+    <meta property="og:title" content="A little something for you, Ireneo!" />
+    <meta
+      property="og:description"
+      content="A magical Christmas and New Year 2027 digital keepsake letter dedicated by Emelyn to Ireneo Troyo."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Full-Viewport Animated Night Sky Canvas -->
+    <canvas id="sky-canvas" class="sky-canvas" aria-hidden="true"></canvas>
+
+    <!-- Background Music -->
+    <audio id="bg-music" src="./assets/look-after-you.mp3" loop preload="metadata"></audio>
+
+    <!-- Top Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#top" class="wordmark">A little something for you, Ireneo!</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#ireneo" class="nav-link">Ireneo</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#surprises" class="nav-link">Surprises</a>
+          <a href="#new-year-2027" class="nav-link">New Year 2027</a>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#ireneo" class="mobile-nav-link">Ireneo</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#surprises" class="mobile-nav-link">Surprises</a>
+        <a href="#new-year-2027" class="mobile-nav-link">New Year 2027</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- SECTION 1: OPENING SCREEN -->
+      <section class="hero-section" id="top" aria-label="Opening Screen">
+        <img
+          src="./assets/hero-background.jpg"
+          alt=""
+          class="hero-bg-img"
+          aria-hidden="true"
+          decoding="async"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <!-- Warm Fairy Lights Garland -->
+        <div class="fairy-garland" aria-hidden="true">
+          <span class="fairy-wire"></span>
+          <span class="fairy-bulb bulb-1"></span>
+          <span class="fairy-bulb bulb-2"></span>
+          <span class="fairy-bulb bulb-3"></span>
+          <span class="fairy-bulb bulb-4"></span>
+          <span class="fairy-bulb bulb-5"></span>
+          <span class="fairy-bulb bulb-6"></span>
+          <span class="fairy-bulb bulb-7"></span>
+          <span class="fairy-bulb bulb-8"></span>
+          <span class="fairy-bulb bulb-9"></span>
+          <span class="fairy-bulb bulb-10"></span>
+          <span class="fairy-bulb bulb-11"></span>
+          <span class="fairy-bulb bulb-12"></span>
+        </div>
+
+        <!-- Glowing Crescent Moon -->
+        <div class="hero-moon" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="moon-svg" focusable="false">
+            <defs>
+              <radialGradient id="heroMoonGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f8f1e3" stop-opacity="0.45" />
+                <stop offset="55%" stop-color="#e2c07d" stop-opacity="0.16" />
+                <stop offset="100%" stop-color="#e2c07d" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="heroMoonBody" x1="20%" y1="10%" x2="80%" y2="90%">
+                <stop offset="0%" stop-color="#fffaf0" />
+                <stop offset="60%" stop-color="#f3dfae" />
+                <stop offset="100%" stop-color="#d4aa60" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#heroMoonGlow)" />
+            <path
+              d="M72 24a36 36 0 1 0 24 58 29 29 0 1 1-24-58Z"
+              fill="url(#heroMoonBody)"
+            />
+          </svg>
+        </div>
+
+        <div class="hero-inner reveal-on-scroll is-visible">
+          <p class="eyebrow">To My Greatest Friend!</p>
+          <h1 class="hero-title">Merry Christmas, Ren! And an early Happy New Year!</h1>
+
+          <div class="hero-subtitle">
+            <p>Since you've made a website for me, why not make one for you too? HAHAHA.</p>
+            <p>
+              I know life has been so draining lately, and grabe ka strong nimo, Ireneo! But I
+              just wanted to let you know and remind you that you don't always have to be strong.
+              Okay ra jud kaayo nga maka-feel tag kakapoy. Sometimes, we just need to take a break
+              and accept that there will be days when things don't go as planned.
+            </p>
+            <p>
+              Ayaw kalimot ug amping sa imong kaugalingon, ha? I hope you give yourself the same
+              kindness and understanding that you give to other people. You deserve to rest, to be
+              happy, and to experience good things, too.
+            </p>
+            <p>
+              I know what you've been going through, and thank you for sharing those things with me
+              and for trusting me. I hope this little website reminds you that someone appreciates
+              you and is wishing you nothing but good things.
+            </p>
+            <p>
+              So, this Christmas, I hope you find little reasons to smile, moments of peace, and
+              people who make life a little lighter.
+            </p>
+            <p>Merry Christmas, Ren! And advance Happy New Year! Amping kanunay!</p>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-read-btn">
+              Take your time to read it.
+            </button>
+            <button type="button" class="btn btn-secondary" id="hero-music-btn">
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span id="hero-music-label">Play Look After You</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span class="scroll-line"></span>
+        </div>
+      </section>
+
+      <!-- SECTION 2: THE CHRISTMAS ENVELOPE -->
+      <section class="envelope-section" id="ireneo" aria-labelledby="envelope-heading">
+        <div class="section-shell reveal-on-scroll">
+          <p class="section-kicker">Sealed for Christmas Eve</p>
+          <h2 class="section-heading" id="envelope-heading">A little note from me to you!</h2>
+
+          <div class="envelope-stage">
+            <div class="envelope-wrapper" id="envelope-wrapper" data-state="closed">
+              <!-- Ground shadow -->
+              <div class="envelope-shadow" aria-hidden="true"></div>
+
+              <!-- 3D Envelope Body -->
+              <div class="envelope-3d" id="envelope-3d">
+                <div class="envelope-back"></div>
+
+                <!-- Sliding Parchment Letter Preview -->
+                <div class="envelope-letter-preview" aria-hidden="true">
+                  <div class="preview-inner">
+                    <span class="preview-date">December 20, 2026</span>
+                    <span class="preview-heading">Basaha Ni Kay Libre Ra Ni</span>
+                    <span class="preview-salutation">Dear Ireneo,</span>
+                    <span class="preview-lines">
+                      <span class="preview-line"></span>
+                      <span class="preview-line preview-line-short"></span>
+                      <span class="preview-line"></span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Side and Bottom Envelope Flaps -->
+                <div class="envelope-pocket" aria-hidden="true">
+                  <div class="pocket-left"></div>
+                  <div class="pocket-right"></div>
+                  <div class="pocket-bottom"></div>
+                  <div class="envelope-gold-trim"></div>
+                </div>
+
+                <!-- Front Address Card -->
+                <div class="envelope-address">
+                  <p class="envelope-recipient">To Ireneo Troyo</p>
+                  <p class="envelope-sender">i-open ren kay makuratan ka HAHAHAHAHAAHA char.</p>
+                </div>
+
+                <!-- Animated 3D Top Flap -->
+                <div class="envelope-flap" aria-hidden="true">
+                  <div class="flap-face flap-front"></div>
+                  <div class="flap-face flap-back"></div>
+                </div>
+
+                <!-- Embossed Burgundy & Gold Wax Seal -->
+                <button
+                  type="button"
+                  class="wax-seal-btn"
+                  id="wax-seal-btn"
+                  aria-label="Click the wax seal to open your letter"
+                >
+                  <span class="wax-seal-ring" aria-hidden="true">
+                    <svg class="wax-seal-star" viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M12 2.5 14.3 9l6.7 2.2-6.7 2.2L12 20l-2.3-6.6L3 11.2 9.7 9 12 2.5Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <p class="envelope-hint" id="envelope-hint">
+              Click the wax seal to open your letter
+            </p>
+
+            <button
+              type="button"
+              class="btn btn-outline envelope-replay-btn"
+              id="envelope-replay-btn"
+            >
+              Seal &amp; Replay Envelope
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: PERSONAL CHRISTMAS LETTER -->
+      <section class="letter-section" id="christmas-letter" aria-labelledby="christmas-letter-heading">
+        <div class="section-shell reveal-on-scroll">
+          <div class="letter-layout">
+            <!-- Flickering Beeswax Candle Accent -->
+            <div class="candle-wrap" aria-hidden="true">
+              <div class="candle-halo"></div>
+              <div class="candle-flame">
+                <span class="flame-outer"></span>
+                <span class="flame-inner"></span>
+              </div>
+              <div class="candle-wick"></div>
+              <div class="candle-body">
+                <span class="candle-drip drip-1"></span>
+                <span class="candle-drip drip-2"></span>
+              </div>
+              <div class="candle-dish"></div>
+            </div>
+
+            <!-- Warm Cream Parchment Letter -->
+            <article class="parchment-card" id="christmas-parchment">
+              <span class="corner-star corner-tl" aria-hidden="true">✦</span>
+              <span class="corner-star corner-tr" aria-hidden="true">✦</span>
+              <span class="corner-star corner-bl" aria-hidden="true">✦</span>
+              <span class="corner-star corner-br" aria-hidden="true">✦</span>
+
+              <header class="letter-header">
+                <p class="letter-date">December 20, 2026</p>
+                <h2 class="letter-heading" id="christmas-letter-heading">
+                  Basaha Ni Kay Libre Ra Ni
+                </h2>
+                <div class="letter-rule" aria-hidden="true"></div>
+              </header>
+
+              <p class="letter-salutation">Dear Ireneo,</p>
+
+              <div class="letter-body" id="christmas-letter-body">
+                <p>
+                  As Christmas approaches, I wanted to make something a little different for you.
+                  Instead of sending an ordinary greeting, I wanted to create something that you
+                  could open and remember.
+                </p>
+                <p>Aha man ko magsugod? haha bitaw</p>
+                <p>
+                  Funny how life works, no? HAHAHA. We've known each other since Grade 10, and if
+                  you still remember, naa koy crush nimo ato nga time. And the funny thing is,
+                  kabalo jud ka ana! 😭
+                </p>
+                <p>
+                  Then after Grade 10, you told me nga makakita ra kog lain nga crush, and
+                  eventually, we lost contact. Four years have passed, and honestly, I thought that
+                  was just how things would stay.
+                </p>
+                <p>
+                  But who would've thought nga ikaw pa diay ang unang mo-chat balik? HAHAHA. I
+                  still remember how surprised I was when you contacted me during my second year in
+                  college. I really wasn't expecting that at all!
+                </p>
+                <p>
+                  I'm also thankful that I finally got to hear your side of the story and
+                  understand what really happened back then and why you left. It was something I
+                  never expected we'd get to talk about again after all those years.
+                </p>
+                <p>
+                  It's funny how someone from your past can suddenly find their way back into your
+                  life. A lot of things have changed since Grade 10, but I'm glad we got the chance
+                  to reconnect and get to know each other again.
+                </p>
+                <p>
+                  And you know what's funny? It's been around four years since we last saw each
+                  other, and until now, wala pa gihapon ta nagkita balik! HAHAHA. Hopefully, we
+                  finally get to find time to meet soon. It would be nice to catch up in person
+                  instead of just through chats. Basin lahi na atong nawng in person HAHAHA!
+                </p>
+                <p>
+                  But seriously, I also want to thank you. Thank you for being one of the people
+                  who make life feel a little lighter lately. Salamat kaayo for being a good friend
+                  to me, for making me smile, for listening, and for sharing parts of your life
+                  with me. I hope you know how much I appreciate you.
+                </p>
+                <p>
+                  So, this Christmas, I hope you find little reasons to smile, moments of peace,
+                  and people who make life a little lighter. I hope the coming year brings you more
+                  opportunities, happiness, and reasons to be proud of yourself.
+                </p>
+                <p>
+                  Merry Christmas, Ren! And advance Happy New Year! Thank you for being a good
+                  friend. Hopefully, magkita na jud ta puhon! HAHAHA. Amping kanunay!
+                </p>
+                <p>I hope this little surprise makes you smile.</p>
+              </div>
+
+              <footer class="letter-footer">
+                <p class="letter-closing">I hate you, but not hating you!</p>
+                <p class="letter-signature">Emelyn</p>
+                <p class="letter-ps">
+                  Could you please scroll slowly as I have a few little surprises tucked inside.
+                </p>
+              </footer>
+
+              <div class="letter-controls">
+                <button type="button" class="btn btn-parchment" id="christmas-show-full">
+                  Show Full Letter
+                </button>
+                <button type="button" class="btn btn-parchment-ghost" id="christmas-replay">
+                  Replay Typewriter
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: POLAROID SCRAPBOOK GALLERY -->
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+        <div class="section-shell reveal-on-scroll">
+          <p class="section-kicker">Kept in a Winter Scrapbook</p>
+          <h2 class="section-heading" id="gallery-heading">Take time to watch each video</h2>
+          <p class="section-subtitle">
+            A collection of words to remind you that brighter days are coming. Bisan usahay lisod
+            ang tanan, ayaw kawa ug paglaom. You've made it through so many days you thought you
+            couldn't handle. So, keep going, Ren. Proud kaayo jud ko nimo!
+          </p>
+
+          <div class="polaroid-grid" id="polaroid-grid">
+            <!-- Item 1: Video 1 -->
+            <button
+              type="button"
+              class="polaroid-card tilt-1"
+              data-gallery-index="0"
+              aria-label="Play video: You deserve a kind world"
+            >
+              <span class="tape-strip tape-top" aria-hidden="true"></span>
+              <span class="sticker-badge sticker-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5 7 7 0 1 1-5-14.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <div class="polaroid-frame polaroid-frame-landscape">
+                <video
+                  src="./assets/video1.mp4#t=0.1"
+                  preload="metadata"
+                  muted
+                  playsinline
+                  class="polaroid-media"
+                ></video>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M8 5.5v13l10.5-6.5L8 5.5Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </div>
+              <p class="polaroid-caption">You deserve a kind world</p>
+            </button>
+
+            <!-- Item 2: Little Ireneo Photo -->
+            <button
+              type="button"
+              class="polaroid-card tilt-2"
+              data-gallery-index="1"
+              aria-label="View photograph: To little Ireneo, look how far you've come!"
+            >
+              <span class="tape-strip tape-angle-left" aria-hidden="true"></span>
+              <span class="sticker-badge sticker-star" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M12 2.5 14.8 9l6.7.6-5.1 4.4 1.5 6.5L12 17l-5.9 3.5L7.6 14 2.5 9.6 9.2 9 12 2.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <div class="polaroid-frame">
+                <img
+                  src="./assets/little-ireneo.jpg"
+                  alt="Little Ireneo smiling softly"
+                  class="polaroid-media polaroid-photo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="polaroid-caption">
+                To little Ireneo, look how far you've come! Amping always!. The world still has so
+                many beautiful things waiting for you.
+              </p>
+            </button>
+
+            <!-- Item 3: Video 2 -->
+            <button
+              type="button"
+              class="polaroid-card tilt-3"
+              data-gallery-index="2"
+              aria-label="Play video: don't hide your pain, Ren."
+            >
+              <span class="tape-strip tape-angle-right" aria-hidden="true"></span>
+              <span class="sticker-badge sticker-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5 7 7 0 1 1-5-14.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <div class="polaroid-frame polaroid-frame-portrait">
+                <video
+                  src="./assets/video2.mp4#t=0.1"
+                  preload="metadata"
+                  muted
+                  playsinline
+                  class="polaroid-media"
+                ></video>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M8 5.5v13l10.5-6.5L8 5.5Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </div>
+              <p class="polaroid-caption">don't hide your pain, Ren.</p>
+            </button>
+
+            <!-- Item 4: Video 3 -->
+            <button
+              type="button"
+              class="polaroid-card tilt-4"
+              data-gallery-index="3"
+              aria-label="Play video: you’ll be okay, just pray and pray"
+            >
+              <span class="tape-strip tape-top" aria-hidden="true"></span>
+              <span class="sticker-badge sticker-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5 7 7 0 1 1-5-14.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <div class="polaroid-frame polaroid-frame-portrait">
+                <video
+                  src="./assets/video3.mp4#t=0.1"
+                  preload="metadata"
+                  muted
+                  playsinline
+                  class="polaroid-media"
+                ></video>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M8 5.5v13l10.5-6.5L8 5.5Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </div>
+              <p class="polaroid-caption">you’ll be okay, just pray and pray</p>
+            </button>
+
+            <!-- Item 5: Video 4 -->
+            <button
+              type="button"
+              class="polaroid-card tilt-5"
+              data-gallery-index="4"
+              aria-label="Play video: Sending virtual hugs to you!"
+            >
+              <span class="tape-strip tape-angle-left" aria-hidden="true"></span>
+              <span class="sticker-badge sticker-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M15.5 3.5a8.5 8.5 0 1 0 5 14.5 7 7 0 1 1-5-14.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <div class="polaroid-frame polaroid-frame-portrait">
+                <video
+                  src="./assets/video4.mp4#t=0.1"
+                  preload="metadata"
+                  muted
+                  playsinline
+                  class="polaroid-media"
+                ></video>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M8 5.5v13l10.5-6.5L8 5.5Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </div>
+              <p class="polaroid-caption">Sending virtual hugs to you!</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: LITTLE CHRISTMAS SURPRISES -->
+      <section class="surprises-section" id="surprises" aria-labelledby="surprises-heading">
+        <div class="section-shell reveal-on-scroll">
+          <p class="section-kicker">Tucked Beneath the Pines</p>
+          <h2 class="section-heading" id="surprises-heading">
+            A little surprise for you, Ren. Hope you will like it.
+          </h2>
+          <p class="section-subtitle">
+            Could you please click the glowing ornaments on the tree, unwrap the velvet gift box,
+            and tap the twinkling stars for hidden notes.
+          </p>
+
+          <p class="progress-counter" id="surprise-progress" aria-live="polite">
+            <span id="surprise-count">0</span> of 10 surprises discovered
+          </p>
+
+          <!-- Tree + Velvet Gift Box Grid -->
+          <div class="surprises-grid">
+            <!-- Interactive Christmas Tree -->
+            <div class="tree-showcase">
+              <div class="tree-frame">
+                <img
+                  src="./assets/christmas-tree.jpg"
+                  alt="Decorated evergreen Christmas tree glowing with warm fairy lights and burgundy ribbons"
+                  class="tree-image"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="tree-vignette" aria-hidden="true"></div>
+
+                <!-- 6 Clickable Glowing Ornaments -->
+                <button
+                  type="button"
+                  class="ornament ornament-gold ornament-1"
+                  data-surprise-id="ornament-1"
+                  data-label=""
+                  data-message="Thank you for bringing warmth into my life."
+                  aria-label="Open glowing gold ornament 1"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  type="button"
+                  class="ornament ornament-burgundy ornament-2"
+                  data-surprise-id="ornament-2"
+                  data-label=""
+                  data-message="I will never ever forget you!"
+                  aria-label="Open glowing burgundy ornament 2"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  type="button"
+                  class="ornament ornament-pearl ornament-3"
+                  data-surprise-id="ornament-3"
+                  data-label="Little Truth"
+                  data-message="You make ordinary days feel soft just by making life dili bug-at."
+                  aria-label="Open glowing pearl ornament: Little Truth"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  type="button"
+                  class="ornament ornament-gold ornament-4"
+                  data-surprise-id="ornament-4"
+                  data-label=""
+                  data-message="May your December smell like pine, cinnamon, and peace that stays long after the holidays."
+                  aria-label="Open glowing gold ornament 4"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  type="button"
+                  class="ornament ornament-burgundy ornament-5"
+                  data-surprise-id="ornament-5"
+                  data-label=""
+                  data-message="Never forget how deeply appreciated you are, even on the days you feel tired."
+                  aria-label="Open glowing burgundy ornament 5"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  type="button"
+                  class="ornament ornament-pearl ornament-6"
+                  data-surprise-id="ornament-6"
+                  data-label=""
+                  data-message="Wherever next year carries us, I am grateful our paths crossed here."
+                  aria-label="Open glowing pearl ornament 6"
+                >
+                  <span class="ornament-cap" aria-hidden="true"></span>
+                  <span class="ornament-sphere" aria-hidden="true"></span>
+                </button>
+              </div>
+              <p class="tree-caption">Tap any glowing ornament on the tree to reveal a note</p>
+            </div>
+
+            <!-- Animated Velvet Gift Box -->
+            <div class="gift-panel">
+              <p class="gift-kicker">This is for u, Ren.</p>
+              <h3 class="gift-title">To My Dearest, Ireneo mah friend</h3>
+
+              <button
+                type="button"
+                class="gift-box-btn"
+                id="gift-box-btn"
+                data-surprise-id="gift-box"
+                aria-expanded="false"
+                aria-controls="gift-message"
+              >
+                <span class="gift-box-scene" aria-hidden="true">
+                  <span class="gift-lid">
+                    <span class="gift-bow-left"></span>
+                    <span class="gift-bow-right"></span>
+                    <span class="gift-bow-knot"></span>
+                    <span class="gift-lid-ribbon"></span>
+                  </span>
+                  <span class="gift-base">
+                    <span class="gift-base-ribbon-v"></span>
+                    <span class="gift-base-ribbon-h"></span>
+                  </span>
+                  <span class="gift-glow"></span>
+                </span>
+                <span class="gift-closed-hint" id="gift-closed-hint">
+                  Could you please tap the ribbon to unwrap your gift
+                </span>
+              </button>
+
+              <div class="gift-message" id="gift-message" hidden>
+                <p>
+                  I guess this little box is my way of wishing you more good days, random
+                  adventures, genuine laughter, and memories that we haven't made yet. Sometimes,
+                  it's the simple things that make life special, like having someone to talk to,
+                  laughing over the most random things, or just enjoying a peaceful day without
+                  worrying too much about everything.
+                </p>
+                <p>
+                  I hope you get to do more of the things that make you happy. I hope you get
+                  opportunities to explore, try new things, and experience moments that make you
+                  feel excited about life again. And most importantly, I hope you don't forget to
+                  enjoy the process while working towards the things you want.
+                </p>
+                <p>
+                  I know you have your own dreams and plans, and I hope you get to achieve them one
+                  by one. There will be good days and not-so-good days, and that's completely fine.
+                  Just keep going at your own pace, and don't forget to give yourself a break when
+                  you need one. I'm sure little by little, you'll get where you want to be.
+                </p>
+                <p>
+                  Also, I hope we get to make more memories together. HAHAHA. Imagine, four years
+                  na diay since Grade 10, and wala pa gihapon ta nagkita balik! Unsa na lang kaha
+                  atong reaction if magkita na jud ta puhon? 😭 I hope we finally find time for
+                  that. It would be nice to catch up in person, share stories, and laugh about all
+                  the things we've missed over the years.
+                </p>
+                <p>
+                  And whenever things get overwhelming, I hope you remember that you don't always
+                  have to figure things out on your own. It's okay to talk about what's bothering
+                  you, to admit that you're tired, or simply to take a step back from everything.
+                  You deserve the same understanding and kindness that you give to others.
+                </p>
+                <p>
+                  Anyway, I just want you to know that I'm genuinely rooting for you. I'll be happy
+                  to hear about your little achievements, your random stories, and even the small
+                  things that make your day. You don't have to do something extraordinary for me to
+                  be happy for you. Seeing you do well and become happier is already something worth
+                  celebrating.
+                </p>
+                <p>
+                  So here's to more conversations, more random chikas, more laughter, and
+                  hopefully, more memories together. I hope the coming years bring you closer to
+                  the things you've been working and wishing for.
+                </p>
+                <p>Rooting for you always, Ren. Amping kanunay, and see you soon puhon!</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Secret Notes Behind the Stars -->
+          <div class="stars-panel">
+            <h3 class="stars-heading">Secret Notes Behind the Stars</h3>
+            <div class="stars-grid">
+              <button
+                type="button"
+                class="star-note-btn"
+                data-surprise-id="star-1"
+                data-label="First Star"
+                data-message="May you always feel guided toward places and people that feel like home."
+                aria-label="Tap twinkling star 1 to reveal hidden note"
+              >
+                <span class="star-icon-wrap" aria-hidden="true">
+                  <svg class="star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 2 14.4 9.2 21.6 12l-7.2 2.8L12 22l-2.4-7.2L2.4 12l7.2-2.8L12 2Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+                <span class="star-note-prompt">Tap this star</span>
+                <span class="star-note-preview">Revealed</span>
+              </button>
+
+              <button
+                type="button"
+                class="star-note-btn"
+                data-surprise-id="star-2"
+                data-label="Second Star"
+                data-message="I hope 2027 surprises you with gentler mornings and bigger joys than you dared to ask for."
+                aria-label="Tap twinkling star 2 to reveal hidden note"
+              >
+                <span class="star-icon-wrap" aria-hidden="true">
+                  <svg class="star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 2 14.4 9.2 21.6 12l-7.2 2.8L12 22l-2.4-7.2L2.4 12l7.2-2.8L12 2Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+                <span class="star-note-prompt">Tap this star</span>
+                <span class="star-note-preview">Revealed</span>
+              </button>
+
+              <button
+                type="button"
+                class="star-note-btn"
+                data-surprise-id="star-3"
+                data-label="Third Star"
+                data-message="Keep your soft heart and your curious spirit — they are the rarest gifts you carry."
+                aria-label="Tap twinkling star 3 to reveal hidden note"
+              >
+                <span class="star-icon-wrap" aria-hidden="true">
+                  <svg class="star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 2 14.4 9.2 21.6 12l-7.2 2.8L12 22l-2.4-7.2L2.4 12l7.2-2.8L12 2Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+                <span class="star-note-prompt">Tap this star</span>
+                <span class="star-note-preview">Revealed</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: NEW YEAR 2027 LETTER -->
+      <section class="newyear-section" id="new-year-2027" aria-labelledby="newyear-heading">
+        <img
+          src="./assets/new-year-background.jpg"
+          alt=""
+          class="newyear-bg-img"
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="newyear-scrim" aria-hidden="true"></div>
+
+        <div class="section-shell reveal-on-scroll">
+          <div class="newyear-intro">
+            <p class="section-kicker">A LITTLE NOTE BEFORE THE NEW YEAR</p>
+            <h2 class="section-heading" id="newyear-heading">Before the Year Ends...</h2>
+            <p class="year-mark">2027</p>
+          </div>
+
+          <article class="parchment-card parchment-newyear" id="newyear-parchment">
+            <span class="corner-star corner-tl" aria-hidden="true">✦</span>
+            <span class="corner-star corner-tr" aria-hidden="true">✦</span>
+            <span class="corner-star corner-bl" aria-hidden="true">✦</span>
+            <span class="corner-star corner-br" aria-hidden="true">✦</span>
+
+            <header class="letter-header">
+              <h3 class="letter-heading">One More Thing I Want to Tell You</h3>
+              <div class="letter-rule" aria-hidden="true"></div>
+            </header>
+
+            <p class="letter-salutation">Dear Ireneo,</p>
+
+            <div class="letter-body" id="newyear-letter-body">
+              <p>As another year begins, I just want to wish you a wonderful 2027!</p>
+              <p>
+                I hope this year brings you more happiness, good health, new opportunities, and
+                success in everything you do. I hope you get to achieve the goals you've been
+                working on, try new things, visit places you've always wanted to go, and make more
+                memories along the way.
+              </p>
+              <p>
+                I hope you have more reasons to smile, more days to enjoy, and fewer things to
+                worry about. Don't pressure yourself too much about the future. Take things one step
+                at a time and remember to enjoy the little moments, too.
+              </p>
+              <p>
+                May this year bring you good experiences, new adventures, and plenty of unexpected
+                blessings. And hopefully, we finally get to see each other again this year! HAHAHA.
+                It's about time!
+              </p>
+              <p>
+                Wishing you all the best this 2027. I hope it's a really good year for you. Happy
+                New Year, Ren!
+              </p>
+              <p>
+                May 2027 bring you happiness, good health, new opportunities, unexpected blessings,
+                and beautiful memories.
+              </p>
+              <p>Here's to another year of possibilities!</p>
+            </div>
+
+            <footer class="letter-footer">
+              <p class="letter-closing">Here's to a wonderful year ahead!</p>
+              <p class="letter-signature">Emelyn</p>
+            </footer>
+
+            <div class="letter-controls">
+              <button type="button" class="btn btn-parchment" id="newyear-show-full">
+                Show Full Letter
+              </button>
+              <button type="button" class="btn btn-parchment-ghost" id="newyear-replay">
+                Replay Typewriter
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 7: GRAND FINALE & FOOTER -->
+      <section class="finale-section" id="finale" aria-labelledby="finale-heading">
+        <div class="section-shell reveal-on-scroll">
+          <!-- Monumental Glowing Crescent Moon with Parallax & Orbiting Constellation Rings -->
+          <div class="finale-celestial" id="finale-celestial" aria-hidden="true">
+            <div class="orbit-ring orbit-outer">
+              <span class="orbit-dot orbit-dot-1"></span>
+              <span class="orbit-dot orbit-dot-2"></span>
+            </div>
+            <div class="orbit-ring orbit-inner">
+              <span class="orbit-dot orbit-dot-3"></span>
+            </div>
+            <div class="finale-moon">
+              <svg viewBox="0 0 220 220" class="finale-moon-svg" focusable="false">
+                <defs>
+                  <radialGradient id="finaleMoonGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#f8f1e3" stop-opacity="0.52" />
+                    <stop offset="50%" stop-color="#e2c07d" stop-opacity="0.18" />
+                    <stop offset="100%" stop-color="#e2c07d" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="finaleMoonBody" x1="18%" y1="10%" x2="82%" y2="90%">
+                    <stop offset="0%" stop-color="#fffdf8" />
+                    <stop offset="55%" stop-color="#f5e2b5" />
+                    <stop offset="100%" stop-color="#cea257" />
+                  </linearGradient>
+                </defs>
+                <circle cx="110" cy="110" r="102" fill="url(#finaleMoonGlow)" />
+                <path
+                  d="M128 42a66 66 0 1 0 44 108 53 53 0 1 1-44-108Z"
+                  fill="url(#finaleMoonBody)"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <p class="section-kicker">Until the Stars Align Again</p>
+          <h2 class="finale-heading" id="finale-heading">
+            Merry Christmas &amp; Happy New Year 2027!
+          </h2>
+          <p class="finale-message">
+            Thank you for being part of my year. I hope life gives you countless reasons to smile.
+            Always take care of yourself, and may beautiful things find their way to you.
+          </p>
+
+          <p class="finale-signature-prefix">With love and warm wishes,</p>
+          <p class="finale-signature-name">Emelyn</p>
+
+          <div class="finale-actions">
+            <button type="button" class="btn btn-primary" id="launch-fireworks-btn">
+              Launch Fireworks
+            </button>
+            <button type="button" class="btn btn-secondary" id="shooting-star-btn">
+              Send a Shooting Star
+            </button>
+          </div>
+
+          <p class="finale-tip">Tip: Click anywhere in the midnight sky to launch a firework</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">A little something for you, Ireneo!</p>
+        <div class="footer-links">
+          <a href="#top" class="footer-link" id="replay-top-link">Replay from Top</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <button type="button" class="footer-link footer-btn" id="export-keepsake-btn">
+            Export Keepsake
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Mini Music Player -->
+    <aside class="music-player" id="music-player" aria-label="Background music player">
+      <button
+        type="button"
+        class="player-toggle"
+        id="player-toggle"
+        aria-label="Play Look After You"
+        aria-pressed="false"
+      >
+        <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5.5v13l10.5-6.5L8 5.5Z" fill="currentColor" />
+        </svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="7" y="5" width="3.8" height="14" rx="1" fill="currentColor" />
+          <rect x="13.2" y="5" width="3.8" height="14" rx="1" fill="currentColor" />
+        </svg>
+      </button>
+
+      <div class="player-meta">
+        <span class="player-title">Look After You</span>
+        <span class="player-artist">The Fray</span>
+      </div>
+
+      <div class="player-bars" id="player-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <label class="player-volume-wrap" aria-label="Volume">
+        <input
+          type="range"
+          id="player-volume"
+          class="player-volume"
+          min="0"
+          max="1"
+          step="0.01"
+          value="1"
+          aria-label="Music volume"
+        />
+      </label>
+    </aside>
+
+    <!-- Gallery Lightbox Modal -->
+    <div
+      class="modal-backdrop"
+      id="lightbox-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      hidden
+    >
+      <div class="lightbox-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="lightbox-close"
+          aria-label="Close gallery viewer"
+        >
+          &times;
+        </button>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-prev"
+          id="lightbox-prev"
+          aria-label="Previous gallery item"
+        >
+          &#8249;
+        </button>
+
+        <div class="lightbox-stage" id="lightbox-stage">
+          <video
+            id="lightbox-video"
+            class="lightbox-media"
+            controls
+            playsinline
+            preload="metadata"
+            hidden
+          ></video>
+          <img id="lightbox-image" class="lightbox-media" alt="" hidden />
+        </div>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-next"
+          id="lightbox-next"
+          aria-label="Next gallery item"
+        >
+          &#8250;
+        </button>
+
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- Ornament / Star Secret Note Modal -->
+    <div
+      class="modal-backdrop"
+      id="note-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-describedby="note-modal-message"
+      hidden
+    >
+      <div class="note-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="note-modal-close"
+          aria-label="Close note"
+        >
+          &times;
+        </button>
+        <span class="note-ornament-emblem" aria-hidden="true">✦</span>
+        <h3 class="note-modal-heading" id="note-modal-heading" hidden></h3>
+        <p class="note-modal-message" id="note-modal-message"></p>
+        <button type="button" class="btn btn-parchment" id="note-modal-ok">Keep This Note</button>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
